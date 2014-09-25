@@ -2,7 +2,7 @@
 	export var routeName = new RouteInformation(name, url);
 - Create a new controller for the route
 	Create a TypeScript file in   routes/controllers/
-		```Javascript
+		```javascript
                 function RouteName(req: express.Request, res: express.Response) {
 		  res.json(responseObject);
 		  res.end();
