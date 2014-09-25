@@ -2,11 +2,12 @@
 	export var routeName = new RouteInformation(name, url);
 - Create a new controller for the route
 	Create a TypeScript file in   routes/controllers/
-		function RouteName(req: express.Request, res: express.Response) {
+		```Javascript
+                function RouteName(req: express.Request, res: express.Response) {
 		  res.json(responseObject);
 		  res.end();
 		};
-		export = RouteName;
+		export = RouteName;```
 		
 - Add controller to controller list
 	routes/controllers/index.ts
