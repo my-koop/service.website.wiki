@@ -21,7 +21,7 @@
 		
 		
 
-Use request
+- Use request
 	var ajax = require("ajax");
 	var routeInfo = require("routeInformation");
 	...
