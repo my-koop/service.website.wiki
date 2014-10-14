@@ -1,5 +1,8 @@
 Necessary installation for the project
 
+- Git : http://git-scm.com/downloads
+- Git client: Optionnal, http://git-scm.com/downloads/guis
+             - Suggested: Github client, [Tortoise Git for windows](https://code.google.com/p/tortoisegit/wiki/Download)
 - Node.Js : http://nodejs.org/  and select "Install"
 
 To work in Visual Studio 2013
