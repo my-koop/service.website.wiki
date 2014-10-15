@@ -4,6 +4,17 @@
 - Git client: Optionnal, http://git-scm.com/downloads/guis
              - Suggested: Github client, [Tortoise Git for windows](https://code.google.com/p/tortoisegit/wiki/Download)
 - Node.Js : http://nodejs.org/  and select "Install"
+- Tsd-Link : `npm install Cellule/Tsd-link -g`
+- Clone projects : 
+```
+git clone https://github.com/my-koop/service.website.git
+tsd-link group -c service.website/tsd.json
+git clone https://github.com/my-koop/module.database.git
+tsd-link group -c module.database/tsd.json
+git clone https://github.com/my-koop/module.inventory.git
+tsd-link group -c module.inventory/tsd.json
+tsd-link group update
+```
 
 # To work in Visual Studio 2013
 - Typescript : http://www.microsoft.com/en-us/download/details.aspx?id=43721 
