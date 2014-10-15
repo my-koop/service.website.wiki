@@ -11,14 +11,14 @@
 - Clone projects : 
 ```
 $ git clone https://github.com/my-koop/service.website.git
-$ npm link ./service.website
 $ tsd-link group -g mykoop -c service.website/tsd.json
 $ git clone https://github.com/my-koop/module.database.git
-$ npm link ./module.database
 $ tsd-link group -g mykoop -c module.database/tsd.json
 $ git clone https://github.com/my-koop/module.inventory.git
-$ npm link ./module.inventory
 $ tsd-link group -g mykoop -c module.inventory/tsd.json
+$ cd service.website
+$ npm link ../module.database
+$ npm link ../module.inventory
 $ tsd-link group update -g mykoop
 ```
 
