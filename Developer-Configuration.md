@@ -15,3 +15,18 @@ To work in Visual Studio 2013
 To work in another IDE or text editor **(todo)**                
 - Typescript :  (Using npm) npm install -g typescript
                 (Reference) http://www.typescriptlang.org/#Download 
+
+To Work in Sublime text 3
+- Download : http://www.sublimetext.com/3
+- Package control : https://sublime.wbond.net/installation
+- typescript add ins : until `https://github.com/Railk/T3S/pull/63` is not resolved
+```
+$ git clone https://github.com/Phaiax/T3S.git
+$ cd T3S
+$ git checkout -b origin/improvements
+Then paste the folder to
+Windows : C:\Users\USERNAME\AppData\Roaming\Sublime Text 3\Packages
+```
+Once the pull request has been resolved, follow
+http://www.macdrifter.com/2012/08/install-sublime-packages-from-github.html
+with https://github.com/Railk/T3S.git
