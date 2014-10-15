@@ -11,15 +11,10 @@
 - Clone projects : 
 ```
 $ git clone https://github.com/my-koop/service.website.git
-$ tsd-link group -g mykoop -c service.website/tsd.json
 $ git clone https://github.com/my-koop/module.database.git
-$ tsd-link group -g mykoop -c module.database/tsd.json
 $ git clone https://github.com/my-koop/module.inventory.git
-$ tsd-link group -g mykoop -c module.inventory/tsd.json
 $ cd service.website
-$ npm link ../module.database
-$ npm link ../module.inventory
-$ tsd-link group update -g mykoop
+$ node UpdateDevLinks.js
 ```
 
 # To work in Visual Studio 2013
