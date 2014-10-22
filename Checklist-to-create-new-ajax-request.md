@@ -1,3 +1,5 @@
+# DEPRECATED
+
 - Create a new route in Scripts/modules/routeInformation.ts
 	```export var routeName = new RouteInformation(name, url);```
 - Create a new controller for the route
