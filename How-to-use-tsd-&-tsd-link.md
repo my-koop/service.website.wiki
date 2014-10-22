@@ -8,15 +8,24 @@ First of all, to check what is tsd go to https://github.com/DefinitelyTyped/tsd
 
 ## Installation
 To install tsd & tsd-link use
-`$ npm install Cellule/tsd#mykoop -g`
-`$ npm install Cellule/tsd-link -g`
+- `$ npm install Cellule/tsd#mykoop -g`
+- `$ npm install Cellule/tsd-link -g`
+
 We use a different tsd than DefinitelyTyped because it overwrites data used by tsd-link
 
 ## Commands
 ### Install module definition
 - To add a new definition from the original repo type `tsd query modulename -a install --save -c tsd-dt.json`
 - To add a new definition from MyKoop use `tsd query mykoop-modulename -a install --save`
-- These downloads the definition file, add a line in `typings/tsd.d.ts` and save the module to `tsd.json` or `
+
+These downloads the definition file, add a line in `typings/tsd.d.ts` and save the module to `tsd.json` or `
 tsd-dt.json`
 
 ### Linking
+Linking means creating symbolic links to use the same version of the file across all projects
+
+There are 2 idioms when it comes to linking type definitions.
+- Linking to a module used with `require("mykoop-module");`
+- Linking to a module using dynamic require `require(moduleNameVar);`
+
+Most of MyKoop module are required dynamically (2nd idiom). The way to link these definition is by using `tsd-link`.
