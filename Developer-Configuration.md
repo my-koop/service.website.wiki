@@ -7,7 +7,7 @@
 - Node-gyp dependencies: https://github.com/TooTallNate/node-gyp/ (python + C/C++ compiler)
 - Typescript :  (Using npm) npm install -g typescript
                 (Reference) http://www.typescriptlang.org/#Download 
-- Tsd : `$ npm install Cellule/tsd#mykoop -g` see [how to use tsd](https://github.com/my-koop/service.website/wiki/How-to-use-tsd-&-tsd-link)
+- Tsd : `$ npm install tsd@next -g` see [how to use tsd](https://github.com/my-koop/service.website/wiki/How-to-use-tsd-&-tsd-link)
 - Tsd-Link : `$ npm install Cellule/Tsd-link -g`
 - Clone projects : 
 ```
