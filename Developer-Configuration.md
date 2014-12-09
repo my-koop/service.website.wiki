@@ -9,14 +9,7 @@
                 (Reference) http://www.typescriptlang.org/#Download 
 - Tsd : `$ npm install tsd@next -g` see [how to use tsd](https://github.com/my-koop/service.website/wiki/How-to-use-tsd-&-tsd-link)
 - Tsd-Link : `$ npm install Cellule/Tsd-link -g`
-- Clone projects : 
-```
-$ git clone https://github.com/my-koop/service.website.git
-$ git clone https://github.com/my-koop/module.database.git
-$ git clone https://github.com/my-koop/module.inventory.git
-$ cd service.website
-$ node UpdateDevLinks.js
-```
+- Clone projects : `$ npm i my-koop/installation -g` `$ mk install -a`
 
 # To work in Visual Studio 2013
 - Typescript : http://www.microsoft.com/en-us/download/details.aspx?id=43721 
